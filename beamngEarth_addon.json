@@ -1,0 +1,85 @@
+{
+ "options": [
+  {
+   "key": "quality",
+   "label": "Quality",
+   "type": "choice",
+   "choices": [
+    "Potato",
+    "Low",
+    "Medium",
+    "High",
+    "Extreme"
+   ],
+   "default": "Medium",
+   "help": "How far away barriers are drawn and how near the car they are solid: Potato 150 m, Low 250, Medium 400, High 600, Extreme 900."
+  },
+  {
+   "key": "hedgeStyle",
+   "label": "Hedge style",
+   "type": "choice",
+   "choices": [
+    "Trimmed",
+    "Bushy"
+   ],
+   "default": "Trimmed",
+   "help": "Trimmed: clipped hedges with a leaf texture and a few leaves sticking out. Bushy: rows of the game's bushes."
+  },
+  {
+   "key": "hedges",
+   "label": "Hedges",
+   "type": "choice",
+   "choices": [
+    "Slow down",
+    "Solid",
+    "Drive through"
+   ],
+   "default": "Slow down",
+   "help": "Slow down: you can drive into a hedge and it drags the car, harder for taller hedges."
+  },
+  {
+   "key": "collision",
+   "label": "Barriers are solid",
+   "type": "bool",
+   "default": true,
+   "help": "Off: drive through every fence and wall. Ctrl+Alt+N switches this while you drive."
+  },
+  {
+   "key": "slopes",
+   "label": "Follow slopes",
+   "type": "bool",
+   "default": true,
+   "help": "Panels follow the ground, posts and hedge sides staying upright. Turn off if they look wrong."
+  },
+  {
+   "key": "roadGates",
+   "label": "Gates across roads",
+   "type": "choice",
+   "choices": [
+    "Shut",
+    "Open"
+   ],
+   "default": "Shut",
+   "help": "Gates mapped on a road never block the car. Shut draws them across the road; Open draws them swung back beside it."
+  },
+  {
+   "key": "replaceBne",
+   "label": "Replace BeamNG.Earth's fences",
+   "type": "bool",
+   "default": true,
+   "help": "Hides BeamNG.Earth's own chain-link fences, construction-site fences and French fences while ours stand in for them. Guard rails and noise walls stay BeamNG.Earth's."
+  },
+  {
+   "key": "yardFences",
+   "label": "Guessed yard fences",
+   "type": "choice",
+   "choices": [
+    "BeamNG",
+    "Off",
+    "Ours"
+   ],
+   "default": "Ours",
+   "help": "BeamNG.Earth puts a low wooden fence along the front of some houses even where none is mapped. BeamNG: keep them. Off: none. Ours: a picket fence of ours where each one stood."
+  }
+ ]
+}
