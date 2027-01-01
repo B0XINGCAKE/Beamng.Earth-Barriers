@@ -3,9 +3,6 @@
 Real fences, walls, hedges, railings, gates and road barriers for **BeamNG.Earth**, built from OpenStreetMap
 wherever you drive. By BoxingCake.
 
-<!-- Screenshots: upload them to an images/ folder in this repository with these names, or change the names here.
-     Delete any line you have no picture for. -->
-![Hedges and fences along a country road](images/hedges.png)
 
 **Install:** paste `https://github.com/B0XINGCAKE/Beamng.Earth-Barriers` into BeamNG.Earth's Add-ons page (Add from
 GitHub), Install, then press **Set up the helper** in the game (pause menu > N+A Barriers > Settings). Full steps
@@ -22,10 +19,6 @@ GitHub), Install, then press **Set up the helper** in the game (pause menu > N+A
 
 - **Natural barriers:** trimmed hedges (in the game's own bush leaves) and bushy hedge rows. You can drive into a
   hedge and it drags the car, or make hedges solid, or drive straight through.
-| | |
-| --- | --- |
-| ![A school's fence](images/school.png) | ![Construction-site fencing](images/construction.png) |
-| ![A gate that matches its fence](images/gate.png) | ![Chain-link round a tennis court](images/tennis.png) |
 
 - **Fences and walls:** wire, post-and-rail, paling, picket, Colorsteel sheet, metal bars, welded mesh, sports nets,
   chain-link, brick and plain walls, railings and handrails. A fence with no type on the map takes one from what is
